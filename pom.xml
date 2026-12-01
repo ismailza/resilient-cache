@@ -44,7 +44,7 @@
         <!-- The Boot version the starter is compiled and tested against. Consumers keep their own: their
              Boot BOM manages every transitive dependency of the starter. -->
         <spring-boot.version>4.1.1</spring-boot.version>
-        <jackson.version>3.1.8</jackson.version>
+        <jackson.version>3.1.9</jackson.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     </properties>
@@ -140,7 +140,7 @@
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-surefire-plugin</artifactId>
-                    <version>3.6.0</version>
+                    <version>3.6.1</version>
                     <configuration>
                         <!-- Mockito loaded as an agent, as its docs instruct, rather than self-attaching. -->
                         <argLine>-javaagent:${org.mockito:mockito-core:jar} -Xshare:off</argLine>
